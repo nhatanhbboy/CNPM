@@ -53,8 +53,6 @@ Docker Compose
 5. Mở http://localhost:8069, tạo database `odoo_lab` (Country Vietnam, bỏ demo data).
 6. Cài các app CRM, Sales, Purchase, Inventory, Invoicing.
 
-[Chèn ảnh: kết quả `docker compose ps`]
-[Chèn ảnh: màn hình đăng nhập/App Launcher của Odoo]
 
 ## 5. Cấu hình hệ thống
 
@@ -88,7 +86,6 @@ Thứ tự khai báo: công ty và tiền tệ, user và quyền, đơn vị tí
 
 Đối tác: CUS001 Công ty Khách hàng ABC; SUP001 Nhà cung cấp XYZ.
 
-[Chèn ảnh: danh sách sản phẩm và đối tác sau khi import]
 
 ## 6. Quy trình ERP
 
@@ -97,7 +94,6 @@ Thứ tự khai báo: công ty và tiền tệ, user và quyền, đơn vị tí
 2. Receipt: nhập đủ 10, Validate. On Hand P001 = 10.
 3. Tạo Vendor Bill từ PO, kiểm tra số lượng/đơn giá, post và đăng ký thanh toán.
 
-[Chèn ảnh: PO, Receipt, Vendor Bill, On Hand]
 
 ### 6.2. Order-to-Cash
 CRM opportunity -> Quotation -> Sales Order -> Delivery -> Customer Invoice -> Payment.
@@ -105,8 +101,6 @@ CRM opportunity -> Quotation -> Sales Order -> Delivery -> Customer Invoice -> P
 2. Bán 3 P001, đơn giá 150.000 VND (tổng 450.000), Confirm.
 3. Delivery: Validate. On Hand P001 = 7.
 4. Create Invoice, kiểm tra tổng 450.000, post, đăng ký payment.
-
-[Chèn ảnh: Sales Order, Delivery, Invoice, On Hand]
 
 ### 6.3. Manufacturing (tùy chọn)
 Nhập thêm 2 P002; BOM: 1 KIT-01 = 1 P001 + 1 P002; MO sản xuất 2 KIT-01. Kết quả kỳ vọng: P001 = 5, P002 = 0, KIT-01 = 2.
@@ -176,8 +170,6 @@ docker compose up -d web
 ```
 Nâng cấp dùng `-u` thay cho `-i`. Kiểm tra exit code sau mỗi lệnh.
 
-[Chèn ảnh: menu Lab Equipment, form thiết bị với tổng giá trị 36.000.000, trường Project Code trên báo giá]
-
 ## 8. Kiểm thử
 
 ### 8.1. Test tự động
@@ -188,7 +180,6 @@ Nâng cấp dùng `-u` thay cho `-i`. Kiểm tra exit code sau mỗi lệnh.
 | test_user_cannot_delete | User nội bộ xóa bị AccessError |
 | test_portal_cannot_read | Portal đọc bị AccessError |
 
-Kết quả chạy: [dán log hoặc ảnh, ghi rõ số test pass].
 
 ### 8.2. Kiểm thử thủ công (UAT)
 | ID | Thao tác | Kỳ vọng | Kết quả |
