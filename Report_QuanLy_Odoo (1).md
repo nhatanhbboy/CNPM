@@ -1,7 +1,7 @@
 # Báo cáo: Triển khai Odoo 19 Community bằng Docker và phát triển module
 
-Họ tên: ……………………  MSSV: ……………………  Lớp: ……………………
-Môn học: ……………………  Giảng viên: ……………………
+Họ tên: Trần Trọng Nhật Anh  MSSV: 079207040549  Lớp: 012012210514
+Môn học: Công nghệ phần mềm  Giảng viên: Nguyễn Văn Chiến
 
 ## 1. Giới thiệu
 
